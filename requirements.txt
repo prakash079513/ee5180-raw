@@ -1,0 +1,9 @@
+torch==2.4.0
+torchtext==0.18.0
+numpy==1.26.4
+tqdm==4.66.4
+scikit-learn==1.5.0
+#### new ones
+spacy==3.7.5
+pandas==2.2.2
+requests==2.32.3
